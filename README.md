@@ -16,7 +16,7 @@ DinoForge is a dinosaur breeding and management application designed to help din
 ### 1. Dashboard
 Displays an overview of the user's dinosaur collection, active breeding programs, incubating eggs, and available habitats.
 
-### 2. Dinosaur Collection
+ 2. Dinosaur Collection
 Allows users to view their dinosaurs. 
 ### 3. Breeding Center
 Provides a place to manage breeding pairs and monitor breeding activity.
