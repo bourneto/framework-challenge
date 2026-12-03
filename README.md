@@ -28,7 +28,5 @@ HTML5 and custom CSS
  
  Card-based dashboard design
  
- Sidebar navigation
- 
  Project Goals
 Create a visually appealing and easy-to-use dinosaur management interface. 
