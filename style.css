@@ -1,0 +1,244 @@
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #101a16;
+    color: #f1f5f2;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    color: #f1f5f2;
+}
+
+.text-secondary {
+    color: #9eaea4 !important;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #17251e;
+    min-height: 100vh;
+    border-right: 1px solid #293b30;
+}
+
+.brand {
+    color: #8bc99b;
+    font-size: 1.6rem;
+}
+
+.nav-heading {
+    color: #718579;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.nav-link {
+    color: #a9b8ae;
+    padding: 12px 15px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: #294b36;
+    color: #a7e6b5;
+}
+
+.sidebar-bottom {
+    margin-top: 50px;
+}
+
+/* Main Content */
+.main-content {
+    background-color: #101a16;
+    min-height: 100vh;
+}
+
+.welcome-text {
+    color: #82c993;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.view-all {
+    color: #8bc99b;
+    text-decoration: none;
+}
+
+.view-all:hover {
+    color: #b0e7bd;
+}
+
+/* Statistics */
+.stat-card {
+    background-color: #1b2b22;
+    border: 1px solid #2d4435;
+    border-radius: 14px;
+    padding: 22px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #6cb77d;
+}
+
+.stat-card p {
+    color: #a9b8ae;
+    margin-bottom: 12px;
+}
+
+.stat-card h2 {
+    font-size: 2rem;
+    color: #a0dfa9;
+}
+
+.stat-card span {
+    color: #789080;
+    font-size: 0.85rem;
+}
+
+/* Dinosaur Cards */
+.dino-card {
+    background-color: #1b2b22;
+    border: 1px solid #2d4435;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.dino-card:hover {
+    transform: translateY(-5px);
+    border-color: #6cb77d;
+}
+
+.dino-image {
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 5rem;
+}
+
+.t-rex-image {
+    background: linear-gradient(135deg, #345b3e, #172a20);
+}
+
+.triceratops-image {
+    background: linear-gradient(135deg, #536b43, #263b2b);
+}
+
+.raptor-image {
+    background: linear-gradient(135deg, #425d50, #1c3025);
+}
+
+.species-tag {
+    color: #8bc99b;
+    background-color: #294b36;
+    padding: 5px 9px;
+    border-radius: 5px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.dino-card h4 {
+    font-size: 1.2rem;
+}
+
+.dino-card p {
+    margin-bottom: 15px;
+}
+
+.dino-card .d-flex span {
+    font-size: 0.8rem;
+    color: #a9b8ae;
+}
+
+.dino-card .status {
+    color: #91d99e !important;
+}
+
+/* Buttons */
+.btn-success {
+    background-color: #3d8c55;
+    border-color: #3d8c55;
+    padding: 10px 18px;
+    font-weight: 600;
+}
+
+.btn-success:hover {
+    background-color: #327345;
+    border-color: #327345;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+    .sidebar {
+        min-height: auto;
+        border-right: none;
+        border-bottom: 1px solid #293b30;
+    }
+
+    .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .main-content {
+        padding: 25px !important;
+    }
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+}
+
+/* Breeding and Incubation Management */
+.management-card {
+    background-color: #1b2b22;
+    border: 1px solid #2d4435;
+    border-radius: 14px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.management-card:hover {
+    border-color: #6cb77d;
+    transform: translateY(-3px);
+}
+
+.management-card h4 {
+    font-size: 1.15rem;
+}
+
+.management-card h5 {
+    color: #a0dfa9;
+}
+
+.management-card .progress {
+    height: 9px;
+    background-color: #304438;
+    border-radius: 10px;
+}
+
+.management-card .progress-bar {
+    border-radius: 10px;
+}
