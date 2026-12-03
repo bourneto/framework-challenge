@@ -15,7 +15,8 @@ Allows users to view their dinosaurs.
 3. Breeding Center
 Provides a place to manage breeding pairs and monitor breeding activity.
  4. Egg Incubator
-Tracks dinosaur eggs and displays incubation progress.  5. Species Library
+Tracks dinosaur eggs and displays incubation progress.
+5. Species Library
 Provides information about different dinosaur species and their characteristics.
  Design Specifications
 CSS Framework: Bootstrap 5
