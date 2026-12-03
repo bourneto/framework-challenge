@@ -19,11 +19,16 @@ Tracks dinosaur eggs and displays incubation progress.
 5. Species Library
 Provides information about different dinosaur species and their characteristics.
  Design Specifications
+
 CSS Framework: Bootstrap 5
 HTML5 and custom CSS
  Dark forest-green and charcoal color palette
+
  Responsive desktop and mobile layouts
+ 
  Card-based dashboard design
+ 
  Sidebar navigation
+ 
  Project Goals
 Create a visually appealing and easy-to-use dinosaur management interface. 
